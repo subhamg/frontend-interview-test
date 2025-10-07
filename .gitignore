@@ -42,4 +42,10 @@ next-env.d.ts
 
 .history
 
+# Interviewer-only files (do not share with candidates)
 NOTES.md
+SOLUTION_REFERENCE.md
+INTERVIEWER_QUICK_REFERENCE.md
+SETUP_CHECKLIST.md
+EVALUATION_RUBRIC.md
+IMPROVEMENTS_SUMMARY.md

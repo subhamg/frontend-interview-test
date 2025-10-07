@@ -18,6 +18,14 @@ npm run dev
 
 Implement a **filterable and sortable user list** with the following requirements:
 
+### ⚠️ Bug Fix (Start Here!)
+
+**There's a bug in the SearchInput component** that prevents it from working as a controlled component. Before implementing new features, please:
+
+1. Open `src/components/SearchInput.tsx`
+2. Identify and fix the bug (hint: look at how the value prop is being used)
+3. Test that the input updates correctly when the parent component changes its value
+
 ### Core Features
 
 - **Search functionality**: Filter users by name or email with real-time search
@@ -58,26 +66,100 @@ public/
 
 ## 🎯 Evaluation Criteria
 
-- **Functionality**: Does the search and sort work correctly?
-- **Code Quality**: Clean, readable, and well-structured code
-- **Performance**: Efficient implementation with proper debouncing
-- **Accessibility**: Proper ARIA attributes and keyboard navigation
-- **TypeScript**: Proper type usage and type safety
-- **User Experience**: Intuitive interface and smooth interactions
+You'll be evaluated on the following dimensions:
 
-## 💡 Tips
+### Functionality (35%)
 
-- Start with basic functionality and iterate
-- Don't worry about perfect styling - focus on functionality
-- Ask questions if anything is unclear
-- Think out loud as you code
-- You can use any additional libraries if needed
+- Bug fix completed correctly
+- Search filtering works (name and email)
+- Debounced search implementation
+- Column sorting functionality
+- Search result highlighting
 
-## 📝 Notes
+### Code Quality (25%)
+
+- TypeScript usage and type safety
+- React best practices (hooks, state management)
+- Component structure and organization
+- Clean, readable code with proper naming
+
+### User Experience (15%)
+
+- Visual design and layout
+- Loading states and error handling
+- User feedback (empty states, result counts)
+- Smooth, responsive interactions
+
+### Problem-Solving & Communication (15%)
+
+- Debugging approach
+- Technical decision explanations
+- Time management (prioritizing core features)
+- Asking clarifying questions
+
+### Bonus (10%)
+
+- Additional features (role filter, pagination)
+- Advanced accessibility
+- Animations/polish
+- Creative solutions
+
+## 💡 Tips for Success
+
+### Time Management (45 minutes total)
+
+1. **Minutes 0-5**: Fix the bug and understand the codebase
+2. **Minutes 5-20**: Implement data fetching and basic search
+3. **Minutes 20-35**: Add sorting functionality
+4. **Minutes 35-40**: Add debouncing and highlighting
+5. **Minutes 40-45**: Polish, test, and add bonus features
+
+### Best Practices
+
+- ✅ Start with the bug fix - it's quick and gets you familiar with the code
+- ✅ Focus on core functionality before styling
+- ✅ Think out loud - explain your thought process
+- ✅ Ask questions when requirements are unclear
+- ✅ Test your implementation as you go
+- ✅ Handle edge cases (empty search, no results, etc.)
+- ❌ Don't spend too much time on styling details
+- ❌ Don't implement bonus features before core requirements
+- ❌ Don't stay silent - communicate your thinking
+
+### Common Pitfalls to Avoid
+
+- Forgetting to make the SearchInput a controlled component
+- Not implementing debouncing (causes performance issues)
+- Forgetting to add keys to mapped elements
+- Not handling loading/error states
+- Poor time management (running out of time before completing core features)
+
+## 📝 Interview Notes
 
 - You'll be sharing your screen and coding live
+- This is a collaborative exercise - we're here to help!
+- Feel free to use Google, documentation, or any resources
 - No need to push changes to version control
-- Feel free to ask for clarification on any requirements
-- The interview is 45 minutes total - manage your time accordingly
+- It's okay if you don't finish everything - we want to see your approach
+- Communication is just as important as code
+
+## 🚀 Getting Unstuck
+
+If you're stuck on something:
+
+1. **Read the error message** carefully - it often tells you exactly what's wrong
+2. **Check the browser console** for errors and warnings
+3. **Review the TypeScript types** - they guide you on what props/data to use
+4. **Look at the TODOs** in the code - they provide hints
+5. **Ask your interviewer** - we're here to help!
+
+## 📚 Helpful Resources
+
+You're free to reference any documentation during the interview:
+
+- [React Hooks Documentation](https://react.dev/reference/react)
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
+- [Tailwind CSS Docs](https://tailwindcss.com/docs)
+- [MDN Web Docs](https://developer.mozilla.org/)
 
 Good luck! 🍀

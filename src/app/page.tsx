@@ -1,3 +1,4 @@
+"use client";
 import SearchInput from "@/components/SearchInput";
 import UserTable from "@/components/UserTable";
 
